@@ -1,10 +1,8 @@
 # TEM_Project
-Previous cheating utils "The Last Dancer" rewritten in ASI plugin, featuring strong bot functionality
+Previous cheating utils "TEM PROJECT" rewritten in ASI plugin, featuring strong bot functionality
 
 UUID activation is removed. Free to use it your own.
 
-
-![](/img/sa-mp-002.png)
 
 ## Requirements
 - Plugin SDK
@@ -22,4 +20,4 @@ ASI file will be put to `build/bin` and `Debug` or `Release` folder, depending o
 
 ## Auther
 
-Created by **Blume** 2025.2.19
+Created by **Melody23452** 2026.11.25
