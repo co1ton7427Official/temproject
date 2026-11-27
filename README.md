@@ -20,4 +20,4 @@ ASI file will be put to `build/bin` and `Debug` or `Release` folder, depending o
 
 ## Auther
 
-Created by **Melody23452** 2026.11.25
+Created by **Melody23452** 2026.11.26
